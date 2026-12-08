@@ -194,5 +194,3 @@ lavka-business-demo-v1  — продолжение демо
 - [Журнал операций и фильтры](screenshots/02-operations.png)
 - [Параметры адаптации](screenshots/03-adaptation.png)
 - [Мобильная версия](screenshots/04-mobile.png)
-
-Состав и порядок публикации проекта: [SUBMISSION.md](SUBMISSION.md).
