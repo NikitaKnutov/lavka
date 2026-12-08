@@ -1,0 +1,17 @@
+{
+  "name": "lavka-business-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Браузерная игра о развитии ларька в торговую сеть",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "demo": "node scripts/generate-demo.mjs && node server.mjs --demo",
+    "demo:data": "node scripts/generate-demo.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

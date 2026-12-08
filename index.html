@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="Лавка — игра о развитии небольшого ларька в торговую сеть">
+  <title>Лавка — от ларька до торговой сети</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Лавка, на главную">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 13h20v13H6zM4 7h24l-2 6H6zM11 7v6m10-6v6M13 26v-7h6v7"/></svg></span>
+        <span><strong>Лавка</strong><small>дело растёт</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <button class="nav-item active" data-page="overview"><span data-icon="grid"></span>Обзор</button>
+        <button class="nav-item" data-page="products"><span data-icon="box"></span>Товары</button>
+        <button class="nav-item" data-page="operations"><span data-icon="receipt"></span>Операции <span class="nav-count" id="operationCount">0</span></button>
+        <button class="nav-item" data-page="stores"><span data-icon="store"></span>Магазины</button>
+        <button class="nav-item" data-page="adaptation"><span data-icon="pulse"></span>Адаптация</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="help-link" data-action="help"><span data-icon="help"></span>Как играть</button>
+        <div class="save-status"><span class="status-dot"></span><span>Прогресс сохранён<small>в этом браузере</small></span></div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="business-status">
+          <span class="stage-badge" id="stageLabel">Ларёк</span>
+          <span class="day-label" id="dayLabel">День 1</span>
+        </div>
+        <div class="topbar-actions">
+          <label class="store-picker"><span data-icon="store"></span><select id="globalStore" aria-label="Выбранный магазин"></select></label>
+          <button class="button button-quiet withdraw-button" data-action="withdraw"><span data-icon="wallet"></span>Забрать деньги</button>
+          <button class="button button-primary" data-action="next-day">Завершить день<span data-icon="arrow"></span></button>
+        </div>
+      </header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog id="modal" class="modal"><div id="modalContent"></div></dialog>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
